@@ -1,0 +1,212 @@
+[
+    {
+        "_id": "t102",
+        "name": "Paint Set Deluxe",
+        "imgUrl": "https://example.com/toy2.jpg",
+        "price": 400,
+        "labels": [
+            "Art",
+            "Box game"
+        ],
+        "createdAt": 1631031813333,
+        "inStock": true
+    },
+    {
+        "name": "Puzzle Cube",
+        "price": 146,
+        "inStock": false,
+        "labels": [
+            "On wheels",
+            "Box game"
+        ],
+        "_id": "36cdO",
+        "createdAt": 1765482173800
+    },
+    {
+        "name": "Race Track",
+        "price": 194,
+        "inStock": true,
+        "labels": [
+            "Outdoor",
+            "Baby"
+        ],
+        "_id": "QSHld",
+        "createdAt": 1765482174852
+    },
+    {
+        "name": "Race Track",
+        "price": 46,
+        "inStock": true,
+        "labels": [
+            "Box game",
+            "Outdoor"
+        ],
+        "_id": "CdXVO",
+        "createdAt": 1765638053902
+    },
+    {
+        "name": "Art Kit",
+        "price": 101,
+        "inStock": false,
+        "labels": [
+            "On wheels",
+            "Box game"
+        ],
+        "_id": "JQBSq",
+        "createdAt": 1765638922643
+    },
+    {
+        "name": "Robot Buddy",
+        "price": 95,
+        "inStock": true,
+        "labels": [
+            "Baby",
+            "Outdoor"
+        ],
+        "_id": "7QHsh",
+        "createdAt": 1765640153673
+    },
+    {
+        "name": "Art Kit",
+        "price": 143,
+        "inStock": false,
+        "labels": [
+            "Baby",
+            "Box game"
+        ],
+        "_id": "E5cx8",
+        "createdAt": 1765640153802
+    },
+    {
+        "name": "Robot Buddy",
+        "price": 182,
+        "inStock": true,
+        "labels": [
+            "Puzzle",
+            "Battery Powered"
+        ],
+        "_id": "9JaF7",
+        "createdAt": 1765640261673
+    },
+    {
+        "name": "Remote Car",
+        "price": 61,
+        "inStock": false,
+        "labels": [
+            "Baby",
+            "Puzzle"
+        ],
+        "_id": "UOtpA",
+        "createdAt": 1765640261809
+    },
+    {
+        "name": "Puzzle Cube",
+        "price": 51,
+        "inStock": true,
+        "labels": [
+            "Baby",
+            "Art"
+        ],
+        "_id": "88V8P",
+        "createdAt": 1765640261957
+    },
+    {
+        "name": "Coloring Set",
+        "price": 97,
+        "inStock": true,
+        "labels": [
+            "Outdoor",
+            "Doll"
+        ],
+        "_id": "rB9g7",
+        "createdAt": 1765643914686
+    },
+    {
+        "name": "Art Kit",
+        "price": 153,
+        "inStock": true,
+        "labels": [
+            "Battery Powered",
+            "On wheels"
+        ],
+        "_id": "GdBv8",
+        "createdAt": 1765644512868
+    },
+    {
+        "name": "Robot Buddy",
+        "price": 149,
+        "inStock": true,
+        "labels": [
+            "On wheels",
+            "Baby"
+        ],
+        "_id": "vXp7v",
+        "createdAt": 1765644522798
+    },
+    {
+        "name": "Remote Car",
+        "price": 500,
+        "inStock": true,
+        "labels": [
+            "Doll",
+            "Art"
+        ],
+        "_id": "frBTQ",
+        "createdAt": 1765644527619
+    },
+    {
+        "name": "Remote Car",
+        "price": 500,
+        "inStock": true,
+        "labels": [
+            "Box game",
+            "Art"
+        ],
+        "_id": "76d7J",
+        "createdAt": 1765644530610
+    },
+    {
+        "name": "Puzzle Cube",
+        "price": 63,
+        "inStock": true,
+        "labels": [
+            "On wheels",
+            "Battery Powered"
+        ],
+        "_id": "AdxS9",
+        "createdAt": 1765644690879
+    },
+    {
+        "name": "Talking Doll",
+        "price": 25,
+        "inStock": true,
+        "labels": [
+            "Doll",
+            "On wheels"
+        ],
+        "_id": "1UIS2",
+        "createdAt": 1765644691784
+    },
+    {
+        "name": "Coloring Set",
+        "price": 177,
+        "inStock": true,
+        "labels": [
+            "Outdoor",
+            "Puzzle"
+        ],
+        "_id": "MU5WL",
+        "createdAt": 1765644950761
+    },
+    {
+        "name": "Puzzle Cube",
+        "price": 86,
+        "inStock": false,
+        "labels": [
+            "Puzzle",
+            "Art"
+        ],
+        "_id": "6zEaJ",
+        "createdAt": 1765645030088
+    }
+]

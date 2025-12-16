@@ -1,0 +1,26 @@
+{
+    "name": "backend",
+    "version": "1.0.0",
+    "description": "",
+    "main": "server.js",
+    "scripts": {
+        "dev": "set PORT=3030&nodemon --ignore \"./data\" server.js",
+        "dev:mac": "export PORT=3030 && nodemon --ignore \"./data\" server.js",
+        "start": "node server.js",
+        "restore-data": "cp ./data/toy-backup.json ./data/toy.json && npm run dev"
+    },
+    "keywords": [],
+    "author": "Ido",
+    "license": "ISC",
+    "type": "module",
+    "dependencies": {
+        "bcrypt": "^6.0.0",
+        "cookie-parser": "^1.4.7",
+        "cors": "^2.8.5",
+        "cryptr": "^6.4.0",
+        "express": "^5.2.1",
+        "follow-redirects": "^1.15.11",
+        "mongodb": "^7.0.0",
+        "nodemon": "^3.1.11"
+    }
+}
